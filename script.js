@@ -37,7 +37,7 @@ const MENU_DATA = {
           'Gà tiềm nguyên con',
           'Tôm rang muối',
           'Mực hấp',
-          'Giò heo hầm',
+          'Bò lên bếp',
           'Lẩu cá',
           'Tráng miệng: Trái cây'
         ]
